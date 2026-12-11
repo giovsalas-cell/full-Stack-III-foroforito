@@ -1,0 +1,6 @@
+projectKey=cinemaforo-front
+serverUrl=http://localhost:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9000/dashboard?id=cinemaforo-front
+ceTaskId=33c648c2-57e8-449d-ab96-a588a06c22fe
+ceTaskUrl=http://localhost:9000/api/ce/task?id=33c648c2-57e8-449d-ab96-a588a06c22fe
