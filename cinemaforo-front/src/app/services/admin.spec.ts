@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 
 import { Admin } from './admin';
 
-describe('Admin', () => {
+describe('AdminService', () => {
   let service: Admin;
 
   beforeEach(() => {
