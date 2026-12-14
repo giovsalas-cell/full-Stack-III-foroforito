@@ -9,6 +9,7 @@ import { NuevoTema } from './pages/nuevo-tema/nuevo-tema';
 import { AdminTemas } from './pages/admin-temas/admin-temas';
 import { AdminComentarios } from './pages/admin-comentarios/admin-comentarios';
 import { AdminUsuarios } from './pages/admin-usuarios/admin-usuarios';
+import { Admin } from './pages/admin/admin';
 import { soloAdmin, soloLogueados } from './guards/guards';
 
 export const routes: Routes = [
@@ -23,7 +24,7 @@ export const routes: Routes = [
   { path: 'nuevo-tema', component: NuevoTema, canActivate: [soloLogueados] },
 
   // Solo administrador
-  { path: 'admin', pathMatch: 'full', redirectTo: 'admin/temas' },
+  { path: 'admin', component: Admin, canActivate: [soloAdmin] },
   { path: 'admin/temas', component: AdminTemas, canActivate: [soloAdmin] },
   { path: 'admin/comentarios', component: AdminComentarios, canActivate: [soloAdmin] },
   { path: 'admin/usuarios', component: AdminUsuarios, canActivate: [soloAdmin] },
